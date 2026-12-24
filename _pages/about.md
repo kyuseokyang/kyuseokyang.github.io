@@ -32,10 +32,9 @@ Projects
   * **Continual object-centric learning:** Explored accumulating visual experience on top of pretrained vision models without backpropagation or replay, integrating associative memory with the current visual context to perceive and distinguish objects in unfamiliar environments.
   * **Cross-modal learning:** Investigated how word meanings emerge from visual and linguistic co-occurrence, showing that structural correspondence between modalities enables zero-shot object–word mapping.
 * **Industrial AI Applications** \| *2023.07 – Present*
-  * Emphasized robust evaluation for small industrial datasets, including generalization to unseen farms, individuals, and gear sets and detection of data confounds.
-  * Built a data preprocessing pipeline integrating genomic information with growth and feeding records for early prediction of beef carcass quality traits.
-  * Diagnosed plant stresses such as drought and bacterial infection from bioimpedance sensor signals and leaf images.
-  * Detected gear tooth pitting and estimated its severity from multi-channel gearbox vibration signals in durability tests.
+  * **Livestock trait prediction:** Developed a knowledge-guided preprocessing framework that reconstructs growth and nutrient intake from irregular farm records, integrating genomic information for early prediction of beef carcass traits.
+  * **Plant stress diagnosis:** Developed a multimodal framework that fuses leaf bioimpedance signals with plant images, distinguishing bacterial diseases and drought with similar symptoms earlier than images alone.
+  * **Gear fault diagnosis:** Developed vibration-based models that detect gear tooth pitting and estimate its severity, using multi-channel shared learning for single-sensor prediction and evaluating detection on unseen gear sets.
 
 Publications
 ======
