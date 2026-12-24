@@ -27,14 +27,11 @@ Research Interests
 
 Projects
 ======
-* **Open-World Continual Learning** \| *2025.03 – Present*
-  * Developed brain-inspired learning models that learn from non-stationary data streams in a single pass, growing new categories on demand without catastrophic forgetting.
+* **Lifelong Learning Machines** \| *2025.03 – Present*
+  * **Open-world continual learning:** Developed brain-inspired models that learn from non-stationary data streams in a single pass, growing new categories on demand without catastrophic forgetting.
   * Unified unsupervised clustering, class-incremental classification, and novel class discovery within one probabilistic category framework.
-  * Improved scalability and structure discovery through efficient local category search and topological relations among learned categories.
-* **Cross-Modal Learning** \| *2025.08 – Present*
-  * Investigated how word meanings emerge from visual and linguistic co-occurrence, modeling cross-situational word learning on large-scale image–caption data.
-  * Learned aligned visual and linguistic representations and showed that the structural correspondence between modalities enables zero-shot object–word mapping.
-  * Evaluated against established computational models of word learning in both static and continual learning settings.
+  * **Continual object-centric learning:** Explored accumulating visual experience on top of pretrained vision models without backpropagation or replay, integrating associative memory with the current visual context to perceive and distinguish objects in unfamiliar environments.
+  * **Cross-modal learning:** Investigated how word meanings emerge from visual and linguistic co-occurrence, showing that structural correspondence between modalities enables zero-shot object–word mapping.
 * **Industrial AI Applications** \| *2023.07 – Present*
   * Emphasized robust evaluation for small industrial datasets, including generalization to unseen farms, individuals, and gear sets and detection of data confounds.
   * Built a data preprocessing pipeline integrating genomic information with growth and feeding records for early prediction of beef carcass quality traits.
