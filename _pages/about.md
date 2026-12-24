@@ -36,10 +36,6 @@ Projects
   * Built a data preprocessing pipeline integrating genomic information with growth and feeding records for early prediction of beef carcass quality traits.
   * Diagnosed plant stresses such as drought and bacterial infection from bioimpedance sensor signals and leaf images.
   * Detected gear tooth pitting and estimated its severity from multi-channel gearbox vibration signals in durability tests.
-* **Agentic AI Trading System** \| *2026.09 – 2027.01*
-  * Built and operated an autonomous LLM-agent system that manages a live brokerage account end-to-end, from multi-source market data collection to strategy execution and order placement under strict risk controls.
-  * Designed a self-improving, evidence-gated research loop in which the agent reviews its own trading outcomes, validates candidate strategies through large-scale historical backtesting, and deploys them only after staged verification.
-  * Orchestrated multi-agent collaboration between operation and research agents, while building market datasets for future reinforcement learning-based decision models.
 
 Publications
 ======
