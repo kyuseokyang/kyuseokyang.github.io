@@ -28,8 +28,7 @@ Research Interests
 Projects
 ======
 * **Lifelong Learning Machines** \| *2025.03 – Present*
-  * **Open-world continual learning:** Developed brain-inspired models that learn from non-stationary data streams in a single pass, growing new categories on demand without catastrophic forgetting.
-  * Unified unsupervised clustering, class-incremental classification, and novel class discovery within one probabilistic category framework.
+  * **Open-world continual learning:** Developed brain-inspired models that learn from non-stationary data streams in a single pass without catastrophic forgetting, unifying clustering, class-incremental classification, and novel class discovery within one probabilistic framework.
   * **Continual object-centric learning:** Explored accumulating visual experience on top of pretrained vision models without backpropagation or replay, integrating associative memory with the current visual context to perceive and distinguish objects in unfamiliar environments.
   * **Cross-modal learning:** Investigated how word meanings emerge from visual and linguistic co-occurrence, showing that structural correspondence between modalities enables zero-shot object–word mapping.
 * **Industrial AI Applications** \| *2023.07 – Present*
