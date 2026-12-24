@@ -38,6 +38,7 @@ Projects
   * **Plant stress diagnosis:** Developed a multimodal framework that fuses leaf bioimpedance signals with plant images, distinguishing bacterial diseases and drought with similar symptoms earlier than images alone.
 * **Industrial AI** \| *2026.09 – Present*
   * **Gear fault diagnosis:** Developed vibration-based models that detect gear tooth pitting and estimate its severity, using multi-channel shared learning for single-sensor prediction and evaluating detection on unseen gear sets.
+  * **Agentic AI trading:** Built an autonomous LLM-agent system that manages trading end-to-end, from market data collection to order execution under strict risk controls, refining its strategies through historical backtesting and staged verification.
 
 Publications
 ======
