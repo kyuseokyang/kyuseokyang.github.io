@@ -8,7 +8,7 @@ redirect_from:
 
 My research focuses on **Artificial General Bio-Intelligence**, drawing insights from zoology and cognitive science to understand and develop biologically inspired intelligence.
 
-Guided by this philosophy, I aim to develop AI systems that continually learn from experience, perceive the world through accumulated knowledge, and adapt their behavior to changing environments.
+I aim to develop AI systems that continually learn from experience, perceive the world through accumulated knowledge, and adapt their behavior to changing environments.
 
 ***Intelligence grows through experience and unfolds in context.***
 
