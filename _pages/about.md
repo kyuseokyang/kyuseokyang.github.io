@@ -10,7 +10,7 @@ My research focuses on **Artificial General Bio-Intelligence**, drawing insights
 
 I aim to develop AI systems that continually learn from experience, perceive the world through accumulated knowledge, and adapt their behavior to changing environments.
 
-***Intelligence grows through experience and unfolds in context.***
+***Intelligence grows through experience and unfolds in the moment.***
 
 Education
 ======
