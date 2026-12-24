@@ -31,11 +31,12 @@ Projects
   * **Open-world continual learning:** Developed brain-inspired models that learn from non-stationary data streams in a single pass without catastrophic forgetting, unifying clustering, class-incremental classification, and novel class discovery within one probabilistic framework.
   * **Continual object-centric learning:** Explored accumulating visual experience on top of pretrained vision models without backpropagation or replay, integrating associative memory with the current visual context to perceive and distinguish objects in unfamiliar environments.
   * **Cross-modal learning:** Investigated how word meanings emerge from visual and linguistic co-occurrence, showing that structural correspondence between modalities enables zero-shot object–word mapping.
-* **Industrial AI Applications** \| *2023.07 – Present*
+* **Agricultural AI** \| *2023.07 – Present*
   * **Livestock trait prediction:** Developed a knowledge-guided preprocessing framework that reconstructs growth and nutrient intake from irregular farm records, integrating genomic information for early prediction of beef carcass traits.
   * **Livestock monitoring:** Distilled vision foundation models into a lightweight cow instance segmentation model using unlabeled farm surveillance images, achieving comparable accuracy with a smaller and faster model.
   * **Livestock price forecasting:** Incorporated seasonal information into deep learning forecasting models through positional embeddings of calendar months, improving the accuracy of Hanwoo auction price prediction.
   * **Plant stress diagnosis:** Developed a multimodal framework that fuses leaf bioimpedance signals with plant images, distinguishing bacterial diseases and drought with similar symptoms earlier than images alone.
+* **Industrial AI** \| *2026.09 – Present*
   * **Gear fault diagnosis:** Developed vibration-based models that detect gear tooth pitting and estimate its severity, using multi-channel shared learning for single-sensor prediction and evaluating detection on unseen gear sets.
 
 Publications
