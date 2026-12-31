@@ -28,8 +28,8 @@ Research Interests
 Projects
 ======
 * **Lifelong Learning Machines** \| *2025.03 – Present*
-  * **Open-world continual learning:** Developed brain-inspired models that learn from non-stationary data streams in a single pass without catastrophic forgetting, unifying clustering, class-incremental classification, and novel class discovery within one probabilistic framework.
-  * **Continual object-centric learning:** Explored accumulating visual experience on top of pretrained vision models without backpropagation or replay, integrating associative memory with the current visual context to perceive and distinguish objects in unfamiliar environments.
+  * **Open-world continual learning:** Developed brain-inspired models that learn categories from non-stationary data streams in a single pass without replay, a predefined number of categories, or dataset-specific tuning, unifying clustering, class-incremental classification, and novel class discovery within one probabilistic framework.
+  * **Continual object-centric learning:** Developed a learning framework that improves object perception through its own visual experience, integrating evidence from a frozen vision model with associative memory in a single pass without backpropagation, replay, or a predefined number of objects.
   * **Cross-modal learning:** Investigated how word meanings emerge from visual and linguistic co-occurrence, showing that structural correspondence between modalities enables zero-shot object–word mapping.
 * **Agricultural AI** \| *2023.07 – Present*
   * **Livestock trait prediction:** Developed a knowledge-guided preprocessing framework that reconstructs growth and nutrient intake from irregular farm records, integrating genomic information for early prediction of beef carcass traits.
