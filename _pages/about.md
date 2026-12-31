@@ -27,10 +27,10 @@ Research Interests
 
 Projects
 ======
-* **Lifelong Learning Machines** \| *2025.03 – Present*
-  * **Open-world continual learning:** Developed brain-inspired models that learn categories from non-stationary data streams in a single pass without replay, a predefined number of categories, or dataset-specific tuning, unifying clustering, class-incremental classification, and novel class discovery within one probabilistic framework.
-  * **Continual object-centric learning:** Developed a learning framework that improves object perception through its own visual experience, integrating evidence from a frozen vision model with associative memory in a single pass without backpropagation, replay, or a predefined number of objects.
-  * **Cross-modal learning:** Investigated how word meanings emerge from visual and linguistic co-occurrence, showing that structural correspondence between modalities enables zero-shot object–word mapping.
+* **Lifelong Learning Machines** \| *2025.03 – Present*<br>Humans and animals keep learning from experience without being told in advance what there is to learn. This research asks how machines can do the same, progressing from categories to objects to word meanings.
+  * **Open-world continual learning:** In the real world, new categories can appear at any time, yet many models need to know their number in advance or be tuned to each dataset. Developed brain-inspired models that form new categories on their own and keep refining them as experience accumulates.
+  * **Continual object-centric learning:** An object that is clear in one scene can be ambiguous in another, yet many models perceive each scene in isolation. Developed a framework that remembers which parts belong together and uses this experience to better perceive objects in new scenes.
+  * **Cross-modal learning:** A word paired with a scene could refer to any of the objects in view, so its meaning must be worked out across many experiences. Investigated how word meanings emerge as images and language occur together, showing that the structure shared by vision and language enables zero-shot object–word mapping.
 * **Agricultural AI** \| *2023.07 – Present*
   * **Livestock trait prediction:** Developed a knowledge-guided preprocessing framework that reconstructs growth and nutrient intake from irregular farm records, integrating genomic information for early prediction of beef carcass traits.
   * **Livestock monitoring:** Distilled vision foundation models into a lightweight cow instance segmentation model using unlabeled farm surveillance images, achieving comparable accuracy with a smaller and faster model.
