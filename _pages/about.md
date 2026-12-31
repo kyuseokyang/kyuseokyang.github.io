@@ -42,5 +42,7 @@ Projects
 
 Publications
 ======
+* **Kyuseok Yang**, Taehyeong Kim. "Predictive Gaussian Adaptive Resonance Theory." *Manuscript in preparation*.
+* **Kyuseok Yang**, Taehyeong Kim. "Perceive Objects at a Glance: Online Object-Centric Learning through Associative Memory." *Manuscript in preparation*.
 * Sanghyeok Choi, Woosang Jeon, **Kyuseok Yang**, Taehyeong Kim. "[SocraticKG: Knowledge Graph Construction via QA-Driven Fact Extraction](https://arxiv.org/abs/2601.10003)." *Findings of the Association for Computational Linguistics (ACL Findings)*, 2026.
 * Woosang Jeon, Taehyeong Kim, Sanghyeok Choi, **Kyuseok Yang**, Seong-Yeop Kim, Mungyeong Song. "[Bridging the Lab-to-Field Gap in Plant Disease Diagnosis through Unsupervised Domain Adaptation Enhanced by Background Recomposition](https://doi.org/10.1016/j.ecoinf.2025.103579)." *Ecological Informatics*, 2026.
